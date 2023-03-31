@@ -14,6 +14,17 @@ msgstr ""
 "Plural-Forms: \n"
 
 #. module: stock_picking_report_product_sticker
+#: model:ir.model.fields.selection,name:stock_picking_report_product_sticker.selection__stock_picking__show_product_stickers__bottom_left
+#: model:ir.model.fields.selection,name:stock_picking_report_product_sticker.selection__stock_picking_type__show_product_stickers__bottom_left
+msgid "Bottom (left)"
+msgstr ""
+
+#. module: stock_picking_report_product_sticker
+#: model:ir.model.fields,help:stock_picking_report_product_sticker.field_stock_picking_type__show_product_stickers
+msgid "Display Product Stickers on chosen position inside the report."
+msgstr ""
+
+#. module: stock_picking_report_product_sticker
 #: model:ir.model,name:stock_picking_report_product_sticker.model_stock_picking_type
 msgid "Picking Type"
 msgstr ""
@@ -30,11 +41,6 @@ msgid "Show Product Stickers"
 msgstr ""
 
 #. module: stock_picking_report_product_sticker
-#: model:ir.model.fields,help:stock_picking_report_product_sticker.field_stock_picking_type__show_product_stickers
-msgid "Show Product Stickers on Pickings of this type."
-msgstr ""
-
-#. module: stock_picking_report_product_sticker
 #: model:ir.model.fields,help:stock_picking_report_product_sticker.field_stock_picking__show_product_stickers
 msgid "Show Product Stickers on pickings of this type."
 msgstr ""
@@ -42,6 +48,12 @@ msgstr ""
 #. module: stock_picking_report_product_sticker
 #: model:ir.model.fields,field_description:stock_picking_report_product_sticker.field_stock_picking__sticker_ids
 msgid "Stickers"
+msgstr ""
+
+#. module: stock_picking_report_product_sticker
+#: model:ir.model.fields.selection,name:stock_picking_report_product_sticker.selection__stock_picking__show_product_stickers__top_right
+#: model:ir.model.fields.selection,name:stock_picking_report_product_sticker.selection__stock_picking_type__show_product_stickers__top_right
+msgid "Top (right)"
 msgstr ""
 
 #. module: stock_picking_report_product_sticker
