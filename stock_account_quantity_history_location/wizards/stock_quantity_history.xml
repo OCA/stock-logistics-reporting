@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_stock_quantity_history_location" model="ir.ui.view">
+        <field
+            name="name"
+        >stock.quantity.history.form - stock_account_quantity_history_location</field>
+        <field name="model">stock.quantity.history</field>
+        <field
+            name="inherit_id"
+            ref="stock_quantity_history_location.view_stock_quantity_history_location"
+        />
+        <field name="arch" type="xml">
+            <field name="location_id" position="attributes">
+                <attribute
+                    name="invisible"
+                >context.get('active_model') not in ('product.product', 'stock.valuation.layer')</attribute>
+            </field>
+        </field>
+    </record>
+</odoo>
