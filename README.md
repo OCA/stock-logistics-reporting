@@ -24,6 +24,7 @@ Available addons
 addon | version | maintainers | summary
 --- | --- | --- | ---
 [stock_delivery_note](stock_delivery_note/) | 19.0.1.0.0 |  | This module allows to fill in a delivery note that will be displayed on delivery report
+[stock_forecast_report_exclude_location](stock_forecast_report_exclude_location/) | 19.0.1.0.0 |  | Leave locations out of the forecasted report
 [stock_move_value_report](stock_move_value_report/) | 19.0.1.0.0 |  | Stock Move Cost Value Report
 [stock_picking_report_custom_description](stock_picking_report_custom_description/) | 19.0.1.0.0 | <a href='https://github.com/carlosdauden'><img src='https://github.com/carlosdauden.png' width='32' height='32' style='border-radius:50%;' alt='carlosdauden'/></a> | Show moves description in picking reports
 [stock_picking_report_delivery_custom_name](stock_picking_report_delivery_custom_name/) | 19.0.1.0.1 | <a href='https://github.com/chienandalu'><img src='https://github.com/chienandalu.png' width='32' height='32' style='border-radius:50%;' alt='chienandalu'/></a> <a href='https://github.com/Andrii9090'><img src='https://github.com/Andrii9090.png' width='32' height='32' style='border-radius:50%;' alt='Andrii9090'/></a> | Allows to hide the product display name in favor of the picking description
