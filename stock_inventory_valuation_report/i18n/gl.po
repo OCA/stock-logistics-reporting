@@ -6,28 +6,34 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 20:41+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.actions.report,print_report_name:stock_inventory_valuation_report.action_stock_inventory_valuation_report_pdf
+#, fuzzy
 msgid "'Inventory Valuation Report - [%s]' % object.inventory_datetime"
 msgstr ""
+"'Informe de valoración do inventario - [%s]' % object.inventory_datetime"
 
 #. module: stock_inventory_valuation_report
 #: model_terms:ir.ui.view,arch_db:stock_inventory_valuation_report.report_buttons
+#, fuzzy
 msgid "<span class=\"fa fa-download\"/>Export"
-msgstr ""
+msgstr "<span class=\"fa fa-download\"/>Exportar"
 
 #. module: stock_inventory_valuation_report
 #: model_terms:ir.ui.view,arch_db:stock_inventory_valuation_report.report_buttons
+#, fuzzy
 msgid "<span class=\"fa fa-print\"/>Print"
-msgstr ""
+msgstr "<span class=\"fa fa-print\"/>Imprimir"
 
 #. module: stock_inventory_valuation_report
 #: model_terms:ir.ui.view,arch_db:stock_inventory_valuation_report.internal_layout
@@ -37,211 +43,250 @@ msgstr ""
 #. module: stock_inventory_valuation_report
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_stock_inventory_valuation_view__barcode
 #: model_terms:ir.ui.view,arch_db:stock_inventory_valuation_report.report_stock_inventory_valuation_lines_header
+#, fuzzy
 msgid "Barcode"
-msgstr ""
+msgstr "Código de barras"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_report_stock_inventory_valuation_report__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: stock_inventory_valuation_report
 #: model_terms:ir.ui.view,arch_db:stock_inventory_valuation_report.report_stock_inventory_valuation_lines_header
+#, fuzzy
 msgid "Cost"
-msgstr ""
+msgstr "Custo"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_stock_inventory_valuation_view__cost_currency_id
+#, fuzzy
 msgid "Cost Currency"
-msgstr ""
+msgstr "Moeda do custo"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_stock_inventory_valuation_view__cost_method
+#, fuzzy
 msgid "Cost Method"
-msgstr ""
+msgstr "Método de custo"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_report_s_i_v_r_report_stock_inventory_valuation_report_xlsx__create_uid
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_report_stock_inventory_valuation_report__create_uid
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_stock_inventory_valuation_view__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_report_s_i_v_r_report_stock_inventory_valuation_report_xlsx__create_date
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_report_stock_inventory_valuation_report__create_date
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_stock_inventory_valuation_view__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_stock_inventory_valuation_view__currency_id
+#, fuzzy
 msgid "Currency"
-msgstr ""
+msgstr "Moeda"
 
 #. module: stock_inventory_valuation_report
 #: model_terms:ir.ui.view,arch_db:stock_inventory_valuation_report.report_stock_inventory_valuation_report_filters
+#, fuzzy
 msgid "Date"
-msgstr ""
+msgstr "Data"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_report_s_i_v_r_report_stock_inventory_valuation_report_xlsx__display_name
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_report_stock_inventory_valuation_report__display_name
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_stock_inventory_valuation_view__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: stock_inventory_valuation_report
 #: model_terms:ir.ui.view,arch_db:stock_inventory_valuation_report.view_stock_valuation_quantity_history
+#, fuzzy
 msgid "Export PDF"
-msgstr ""
+msgstr "Exportar a PDF"
 
 #. module: stock_inventory_valuation_report
 #: model_terms:ir.ui.view,arch_db:stock_inventory_valuation_report.view_stock_valuation_quantity_history
+#, fuzzy
 msgid "Export XLSX"
-msgstr ""
+msgstr "Exportar a XLSX"
 
 #. module: stock_inventory_valuation_report
 #. odoo-python
 #: code:addons/stock_inventory_valuation_report/wizard/stock_quantity_history.py:0
+#, fuzzy
 msgid "Failed context evaluation: %(context)s"
-msgstr ""
+msgstr "Erro na avaliación do contexto: %(context)s"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_report_s_i_v_r_report_stock_inventory_valuation_report_xlsx__id
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_report_stock_inventory_valuation_report__id
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_stock_inventory_valuation_view__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_report_stock_inventory_valuation_report__inventory_datetime
+#, fuzzy
 msgid "Inventory Datetime"
-msgstr ""
+msgstr "Data e hora do inventario"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.actions.client,name:stock_inventory_valuation_report.action_stock_inventory_valuation_report_html
 #: model_terms:ir.ui.view,arch_db:stock_inventory_valuation_report.report_stock_inventory_valuation_report_base
+#, fuzzy
 msgid "Inventory Valuation Report"
-msgstr ""
+msgstr "Informe de valoración do inventario"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_report_s_i_v_r_report_stock_inventory_valuation_report_xlsx__write_uid
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_report_stock_inventory_valuation_report__write_uid
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_stock_inventory_valuation_view__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_report_s_i_v_r_report_stock_inventory_valuation_report_xlsx__write_date
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_report_stock_inventory_valuation_report__write_date
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_stock_inventory_valuation_view__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_stock_inventory_valuation_view__name
 #: model_terms:ir.ui.view,arch_db:stock_inventory_valuation_report.report_stock_inventory_valuation_lines_header
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: stock_inventory_valuation_report
 #: model_terms:ir.ui.view,arch_db:stock_inventory_valuation_report.report_stock_inventory_valuation_report_filters
+#, fuzzy
 msgid "Partner"
-msgstr ""
+msgstr "Contacto"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_stock_inventory_valuation_view__qty_at_date
+#, fuzzy
 msgid "Qty At Date"
-msgstr ""
+msgstr "Cantidade á data"
 
 #. module: stock_inventory_valuation_report
 #: model_terms:ir.ui.view,arch_db:stock_inventory_valuation_report.report_stock_inventory_valuation_lines_header
+#, fuzzy
 msgid "Quantity"
-msgstr ""
+msgstr "Cantidade"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_stock_inventory_valuation_view__reference
 #: model_terms:ir.ui.view,arch_db:stock_inventory_valuation_report.report_stock_inventory_valuation_lines_header
+#, fuzzy
 msgid "Reference"
-msgstr ""
+msgstr "Referencia"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_stock_inventory_valuation_view__report_id
+#, fuzzy
 msgid "Report"
-msgstr ""
+msgstr "Informe"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.model,name:stock_inventory_valuation_report.model_report_s_i_v_r_report_stock_inventory_valuation_report_xlsx
+#, fuzzy
 msgid "Report Stock Inventory Valuation xlsx"
-msgstr ""
+msgstr "Informe de valoración de existencias xlsx"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_report_stock_inventory_valuation_report__results
+#, fuzzy
 msgid "Results"
-msgstr ""
+msgstr "Resultados"
 
 #. module: stock_inventory_valuation_report
 #: model_terms:ir.ui.view,arch_db:stock_inventory_valuation_report.view_stock_valuation_quantity_history
+#, fuzzy
 msgid "Retrieve the Inventory Quantities"
-msgstr ""
+msgstr "Recuperar as cantidades de inventario"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_stock_inventory_valuation_view__standard_price
+#, fuzzy
 msgid "Standard Price"
-msgstr ""
+msgstr "Prezo estándar"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.model,name:stock_inventory_valuation_report.model_report_stock_inventory_valuation_report
+#, fuzzy
 msgid "Stock Inventory Valuation Report"
-msgstr ""
+msgstr "Informe de valoración de existencias"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.actions.report,name:stock_inventory_valuation_report.action_stock_inventory_valuation_report_pdf
+#, fuzzy
 msgid "Stock Inventory Valuation Report PDF"
-msgstr ""
+msgstr "Informe de valoración de existencias PDF"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.actions.report,name:stock_inventory_valuation_report.action_stock_inventory_valuation_report_xlsx
+#, fuzzy
 msgid "Stock Inventory Valuation Report XLSX"
-msgstr ""
+msgstr "Informe de valoración de existencias XLSX"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.model,name:stock_inventory_valuation_report.model_stock_inventory_valuation_view
+#, fuzzy
 msgid "Stock Inventory Valuation View"
-msgstr ""
+msgstr "Vista de valoración de existencias"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.model,name:stock_inventory_valuation_report.model_stock_quantity_history
+#, fuzzy
 msgid "Stock Quantity History"
-msgstr ""
+msgstr "Historial de cantidades de existencias"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_stock_inventory_valuation_view__stock_value
+#, fuzzy
 msgid "Stock Value"
-msgstr ""
+msgstr "Valor das existencias"
 
 #. module: stock_inventory_valuation_report
 #: model_terms:ir.ui.view,arch_db:stock_inventory_valuation_report.report_stock_inventory_valuation_report_filters
+#, fuzzy
 msgid "Tax ID"
-msgstr ""
+msgstr "NIF"
 
 #. module: stock_inventory_valuation_report
 #: model_terms:ir.ui.view,arch_db:stock_inventory_valuation_report.report_stock_inventory_valuation_lines_header
+#, fuzzy
 msgid "UoM"
-msgstr ""
+msgstr "UdM"
 
 #. module: stock_inventory_valuation_report
 #: model:ir.model.fields,field_description:stock_inventory_valuation_report.field_stock_inventory_valuation_view__uom_id
+#, fuzzy
 msgid "Uom"
-msgstr ""
+msgstr "UdM"
 
 #. module: stock_inventory_valuation_report
 #: model_terms:ir.ui.view,arch_db:stock_inventory_valuation_report.report_stock_inventory_valuation_lines_header
+#, fuzzy
 msgid "Value"
-msgstr ""
+msgstr "Valor"
 
 #. module: stock_inventory_valuation_report
 #: model_terms:ir.ui.view,arch_db:stock_inventory_valuation_report.view_stock_valuation_quantity_history
+#, fuzzy
 msgid "View report"
-msgstr ""
+msgstr "Ver informe"
