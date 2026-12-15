@@ -6,153 +6,192 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 20:41+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_move_value_report
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.report_stock_picking_value_document
+#, fuzzy
 msgid ""
 "<span>\n"
 "                                    <strong>Customer Address:</strong>\n"
 "                                </span>"
 msgstr ""
+"<span>\n"
+"                                    <strong>Enderezo do cliente:</strong>\n"
+"                                </span>"
 
 #. module: stock_move_value_report
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.report_stock_picking_value_document
+#, fuzzy
 msgid ""
 "<span>\n"
 "                                    <strong>Delivery Address:</strong>\n"
 "                                </span>"
 msgstr ""
+"<span>\n"
+"                                    <strong>Enderezo de entrega:</strong>\n"
+"                                </span>"
 
 #. module: stock_move_value_report
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.report_stock_picking_value_document
+#, fuzzy
 msgid ""
 "<span>\n"
 "                                    <strong>Partner Address:</strong>\n"
 "                                </span>"
 msgstr ""
+"<span>\n"
+"                                    <strong>Enderezo do contacto:</strong>\n"
+"                                </span>"
 
 #. module: stock_move_value_report
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.report_stock_picking_value_document
+#, fuzzy
 msgid ""
 "<span>\n"
 "                                    <strong>Warehouse Address:</strong>\n"
 "                                </span>"
 msgstr ""
+"<span>\n"
+"                                    <strong>Enderezo do almacén:</strong>\n"
+"                                </span>"
 
 #. module: stock_move_value_report
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.report_stock_picking_value_document
+#, fuzzy
 msgid "<strong>Commitment Date</strong>"
-msgstr ""
+msgstr "<strong>Data de compromiso</strong>"
 
 #. module: stock_move_value_report
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.report_stock_inventory_value_document
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.report_stock_scrap_value_document
+#, fuzzy
 msgid "<strong>Date</strong>"
-msgstr ""
+msgstr "<strong>Data</strong>"
 
 #. module: stock_move_value_report
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.report_stock_inventory_value_document
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.report_stock_scrap_value_document
+#, fuzzy
 msgid "<strong>Location</strong>"
-msgstr ""
+msgstr "<strong>Localización</strong>"
 
 #. module: stock_move_value_report
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.report_stock_picking_value_document
+#, fuzzy
 msgid "<strong>Order (Origin)</strong>"
-msgstr ""
+msgstr "<strong>Pedido (Orixe)</strong>"
 
 #. module: stock_move_value_report
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.stock_move_lines_value
+#, fuzzy
 msgid "<strong>Product</strong>"
-msgstr ""
+msgstr "<strong>Produto</strong>"
 
 #. module: stock_move_value_report
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.stock_move_lines_value
+#, fuzzy
 msgid "<strong>Quantity</strong>"
-msgstr ""
+msgstr "<strong>Cantidade</strong>"
 
 #. module: stock_move_value_report
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.report_stock_picking_value_document
+#, fuzzy
 msgid "<strong>Scheduled Date</strong>"
-msgstr ""
+msgstr "<strong>Data planificada</strong>"
 
 #. module: stock_move_value_report
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.report_stock_scrap_value_document
+#, fuzzy
 msgid "<strong>Source Document</strong>"
-msgstr ""
+msgstr "<strong>Documento de orixe</strong>"
 
 #. module: stock_move_value_report
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.report_stock_inventory_value_document
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.report_stock_picking_value_document
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.report_stock_scrap_value_document
+#, fuzzy
 msgid "<strong>State</strong>"
-msgstr ""
+msgstr "<strong>Estado</strong>"
 
 #. module: stock_move_value_report
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.stock_move_lines_value
+#, fuzzy
 msgid "<strong>Subtotal</strong>"
-msgstr ""
+msgstr "<strong>Subtotal</strong>"
 
 #. module: stock_move_value_report
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.report_stock_move_value_document
+#, fuzzy
 msgid "<strong>Total operations value balance</strong>"
-msgstr ""
+msgstr "<strong>Balance total de operacións</strong>"
 
 #. module: stock_move_value_report
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.stock_move_lines_value_total
+#, fuzzy
 msgid "<strong>Total</strong>"
-msgstr ""
+msgstr "<strong>Total</strong>"
 
 #. module: stock_move_value_report
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.stock_move_lines_value
+#, fuzzy
 msgid "<strong>Value</strong>"
-msgstr ""
+msgstr "<strong>Valor</strong>"
 
 #. module: stock_move_value_report
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.report_stock_inventory_value_document
+#, fuzzy
 msgid "Inventory"
-msgstr ""
+msgstr "Inventario"
 
 #. module: stock_move_value_report
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.stock_move_lines_value
+#, fuzzy
 msgid "Lot/Serial Number"
-msgstr ""
+msgstr "Número de lote/serie"
 
 #. module: stock_move_value_report
 #: model:ir.actions.report,name:stock_move_value_report.action_report_stock_move_line_value
 #: model:ir.actions.report,name:stock_move_value_report.action_report_stock_move_value
+#, fuzzy
 msgid "Operations Cost Value Report"
-msgstr ""
+msgstr "Informe de valor do custo das operacións"
 
 #. module: stock_move_value_report
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.report_stock_move_value_document
+#, fuzzy
 msgid "Picking"
-msgstr ""
+msgstr "Albará"
 
 #. module: stock_move_value_report
 #: model:ir.actions.report,name:stock_move_value_report.action_report_stock_picking_value
+#, fuzzy
 msgid "Picking Operations Cost Value"
-msgstr ""
+msgstr "Valor do custo das operacións do albará"
 
 #. module: stock_move_value_report
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.report_stock_move_value_document
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.report_stock_scrap_value_document
+#, fuzzy
 msgid "Scrap"
-msgstr ""
+msgstr "Refugar"
 
 #. module: stock_move_value_report
 #: model:ir.actions.report,name:stock_move_value_report.action_report_stock_scrap_value
+#, fuzzy
 msgid "Scrap Operations Cost Value"
-msgstr ""
+msgstr "Valor do custo das operacións de refugallo"
 
 #. module: stock_move_value_report
 #: model_terms:ir.ui.view,arch_db:stock_move_value_report.report_stock_move_value_document
+#, fuzzy
 msgid "Selected operations cost value"
-msgstr ""
+msgstr "Valor do custo das operacións seleccionadas"
