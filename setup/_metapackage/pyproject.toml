@@ -1,8 +1,9 @@
 [project]
 name = "odoo-addons-oca-stock-logistics-reporting"
-version = "20.0.20261123.0"
+version = "20.0.20261215.0"
 dependencies = [
     "odoo-addon-stock_picking_report_custom_description==20.0.*",
+    "odoo-addon-stock_picking_report_valued==20.0.*",
 ]
 classifiers=[
     "Programming Language :: Python",
