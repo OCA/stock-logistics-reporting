@@ -6,264 +6,322 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 23:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_quant_history
 #: model_terms:ir.ui.view,arch_db:stock_quant_history.view_stock_quant_history_snapshot_form
+#, fuzzy
 msgid "<span>History details</span>"
-msgstr ""
+msgstr "<span>Detalles do historial</span>"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,help:stock_quant_history.field_stock_quant_history_snapshot__previous_snapshot_id
+#, fuzzy
 msgid "Base snapshot used to generate this snapshot"
-msgstr ""
+msgstr "Instantánea base utilizada para xerar esta instantánea"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: stock_quant_history
 #: model:ir.actions.server,name:stock_quant_history.action_multi_related_stock_quant_history_tree_view
+#, fuzzy
 msgid "Compare stocks"
-msgstr ""
+msgstr "Comparar existencias"
 
 #. module: stock_quant_history
 #: model_terms:ir.actions.act_window,help:stock_quant_history.action_stock_quant_history_snapshot
+#, fuzzy
 msgid "Create your first snapshot!"
-msgstr ""
+msgstr "Cree a súa primeira instantánea!"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history__create_uid
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history_snapshot__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history__create_date
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history_snapshot__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,help:stock_quant_history.field_stock_quant_history_snapshot__generated_date
+#, fuzzy
 msgid "Date when stock.quant.history line have been created."
-msgstr ""
+msgstr "Data na que se creou a liña de stock.quant.history."
 
 #. module: stock_quant_history
 #: model:ir.model.fields,help:stock_quant_history.field_stock_quant_history__product_uom_id
+#, fuzzy
 msgid "Default unit of measure used for all stock operations."
 msgstr ""
+"Unidade de medida predeterminada utilizada para todas as operacións de "
+"existencias."
 
 #. module: stock_quant_history
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history__display_name
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history_snapshot__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: stock_quant_history
 #: model:ir.model.fields.selection,name:stock_quant_history.selection__stock_quant_history_snapshot__state__draft
+#, fuzzy
 msgid "Draft"
-msgstr ""
+msgstr "Borrador"
 
 #. module: stock_quant_history
 #: model_terms:ir.ui.view,arch_db:stock_quant_history.view_stock_quant_history_snapshot_form
+#, fuzzy
 msgid "Generate"
-msgstr ""
+msgstr "Xerar"
 
 #. module: stock_quant_history
 #: model_terms:ir.actions.act_window,help:stock_quant_history.action_stock_quant_history
+#, fuzzy
 msgid "Generate stock quant history from stock quant history snapshot before!"
 msgstr ""
+"Xere primeiro o historial de existencias a partir da instantánea do "
+"historial de existencias!"
 
 #. module: stock_quant_history
 #: model:ir.model.fields.selection,name:stock_quant_history.selection__stock_quant_history_snapshot__state__generated
+#, fuzzy
 msgid "Generated"
-msgstr ""
+msgstr "Xerado"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history_snapshot__generated_date
+#, fuzzy
 msgid "Generated date"
-msgstr ""
+msgstr "Data de xeración"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,help:stock_quant_history.field_stock_quant_history_snapshot__stock_quant_history_ids
+#, fuzzy
 msgid "Generated stock quant history for current snapshot settings."
 msgstr ""
+"Historial de existencias xerado para a configuración actual da instantánea."
 
 #. module: stock_quant_history
 #: model_terms:ir.ui.view,arch_db:stock_quant_history.view_stock_quant_history_search
 #: model_terms:ir.ui.view,arch_db:stock_quant_history.view_stock_quant_history_snapshot_search
+#, fuzzy
 msgid "Group By"
-msgstr ""
+msgstr "Agrupar por"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history__id
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history_snapshot__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history__inventory_date
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history_snapshot__inventory_date
 #: model_terms:ir.ui.view,arch_db:stock_quant_history.view_stock_quant_history_search
 #: model_terms:ir.ui.view,arch_db:stock_quant_history.view_stock_quant_history_snapshot_search
+#, fuzzy
 msgid "Inventory date"
-msgstr ""
+msgstr "Data de inventario"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history__write_uid
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history_snapshot__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history__write_date
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history_snapshot__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,help:stock_quant_history.field_stock_quant_history__company_id
+#, fuzzy
 msgid "Let this field empty if this location is shared between companies"
 msgstr ""
+"Deixe baleiro este campo se a localización se comparte entre as empresas"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history__location_id
 #: model_terms:ir.ui.view,arch_db:stock_quant_history.view_stock_quant_history_search
+#, fuzzy
 msgid "Location"
-msgstr ""
+msgstr "Localización"
 
 #. module: stock_quant_history
 #: model_terms:ir.ui.view,arch_db:stock_quant_history.view_stock_quant_history_search
+#, fuzzy
 msgid "Location and sub-locations of"
-msgstr ""
+msgstr "Localización e sublocalizacións de"
 
 #. module: stock_quant_history
 #: model_terms:ir.ui.view,arch_db:stock_quant_history.view_stock_quant_history_search
+#, fuzzy
 msgid "Lot"
-msgstr ""
+msgstr "Lote"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history__lot_id
+#, fuzzy
 msgid "Lot/Serial Number"
-msgstr ""
+msgstr "Número de lote/serie"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history_snapshot__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history__product_id
 #: model_terms:ir.ui.view,arch_db:stock_quant_history.view_stock_quant_history_search
+#, fuzzy
 msgid "Product"
-msgstr ""
+msgstr "Produto"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history__product_tmpl_id
+#, fuzzy
 msgid "Product Template"
-msgstr ""
+msgstr "Modelo de produto"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history__quantity
+#, fuzzy
 msgid "Quantity"
-msgstr ""
+msgstr "Cantidade"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,help:stock_quant_history.field_stock_quant_history__quantity
+#, fuzzy
 msgid ""
 "Quantity of products in this quant, in the default unit of measure of the "
 "product"
 msgstr ""
+"Cantidade de produtos neste cuanto, na unidade de medida predeterminada do "
+"produto"
 
 #. module: stock_quant_history
 #. odoo-python
 #: code:addons/stock_quant_history/models/stock_quant_history_snapshot.py:0
 #: model:ir.ui.menu,name:stock_quant_history.menu_action_stock_quant_history_snapshot
 #: model_terms:ir.ui.view,arch_db:stock_quant_history.view_stock_quant_history_search
+#, fuzzy
 msgid "Snapshot"
-msgstr ""
+msgstr "Instantánea"
 
 #. module: stock_quant_history
 #. odoo-python
 #: code:addons/stock_quant_history/models/stock_quant_history_snapshot.py:0
+#, fuzzy
 msgid "Snapshot %s"
-msgstr ""
+msgstr "Instantánea %s"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history_snapshot__previous_snapshot_id
+#, fuzzy
 msgid "Snapshot base"
-msgstr ""
+msgstr "Instantánea base"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history__snapshot_id
+#, fuzzy
 msgid "Snapshot settings"
-msgstr ""
+msgstr "Configuración da instantánea"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,help:stock_quant_history.field_stock_quant_history__snapshot_id
+#, fuzzy
 msgid "Snapshot settings used to generate this line"
-msgstr ""
+msgstr "Configuración da instantánea usada para xerar esta liña"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history_snapshot__state
 #: model_terms:ir.ui.view,arch_db:stock_quant_history.view_stock_quant_history_snapshot_search
+#, fuzzy
 msgid "Status"
-msgstr ""
+msgstr "Estado"
 
 #. module: stock_quant_history
 #: model_terms:ir.ui.view,arch_db:stock_quant_history.view_stock_quant_history_search
 #: model_terms:ir.ui.view,arch_db:stock_quant_history.view_stock_quant_history_snapshot_search
+#, fuzzy
 msgid "Stock date"
-msgstr ""
+msgstr "Data de existencias"
 
 #. module: stock_quant_history
 #: model:ir.ui.menu,name:stock_quant_history.menu_action_stock_history
 #: model:ir.ui.menu,name:stock_quant_history.menu_action_stock_quant_history
+#, fuzzy
 msgid "Stock history"
-msgstr ""
+msgstr "Historial de existencias"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history_snapshot__stock_quant_history_ids
+#, fuzzy
 msgid "Stock quant history"
-msgstr ""
+msgstr "Historial de existencias"
 
 #. module: stock_quant_history
 #: model_terms:ir.ui.view,arch_db:stock_quant_history.view_stock_quant_history_pivot
+#, fuzzy
 msgid "Stock quants"
-msgstr ""
+msgstr "Quants de existencias"
 
 #. module: stock_quant_history
 #: model:ir.model,name:stock_quant_history.model_stock_quant_history
+#, fuzzy
 msgid "Stock quants history"
-msgstr ""
+msgstr "Historial dos quants de existencias"
 
 #. module: stock_quant_history
 #: model:ir.actions.act_window,name:stock_quant_history.action_stock_quant_history
 #: model:ir.actions.act_window,name:stock_quant_history.action_stock_quant_history_snapshot
+#, fuzzy
 msgid "Stock snapshot"
-msgstr ""
+msgstr "Instantánea de existencias"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,help:stock_quant_history.field_stock_quant_history__inventory_date
 #: model:ir.model.fields,help:stock_quant_history.field_stock_quant_history_snapshot__inventory_date
+#, fuzzy
 msgid ""
 "The date used to create stock.quant.history as it was for the given date"
 msgstr ""
+"A data usada para crear stock.quant.history tal e como estaba na data "
+"indicada"
 
 #. module: stock_quant_history
 #: model:ir.model.fields,field_description:stock_quant_history.field_stock_quant_history__product_uom_id
+#, fuzzy
 msgid "Unit of Measure"
-msgstr ""
+msgstr "Unidade de medida"
 
 #. module: stock_quant_history
 #: model:ir.model,name:stock_quant_history.model_stock_quant_history_snapshot
+#, fuzzy
 msgid "stock.quant.history generation configuration model"
-msgstr ""
+msgstr "Modelo de configuración da xeración de stock.quant.history"
