@@ -16,7 +16,6 @@ class StockQuantityHistory(models.TransientModel):
             self.location_id
             and self.env.context.get("active_model") == "stock.valuation.layer"
         ):
-            operator = "child_of" if self.include_child_locations else "="
             action["domain"] = expression.AND(
                 [
                     action["domain"],
@@ -24,12 +23,12 @@ class StockQuantityHistory(models.TransientModel):
                         "|",
                         (
                             "stock_move_id.location_dest_id",
-                            operator,
+                            "child_of",
                             self.location_id.id,
                         ),
                         (
                             "stock_move_id.location_id",
-                            operator,
+                            "child_of",
                             self.location_id.id,
                         ),
                     ],

@@ -42,7 +42,6 @@ class TestValuationLocation(
         wizard = self.sqh_model.create(
             {
                 "location_id": self.test_stock_loc.id,
-                "include_child_locations": True,
                 "inventory_datetime": datetime.today(),
             }
         )
@@ -55,9 +54,7 @@ class TestValuationLocation(
         self.assertEqual(product.quantity_svl - qty_svl_prev, 60)
 
     def test_stock_location_valuation_without_location_id(self):
-        wizard = self.sqh_model.create(
-            {"include_child_locations": True, "inventory_datetime": datetime.today()}
-        )
+        wizard = self.sqh_model.create({"inventory_datetime": datetime.today()})
         action = wizard.with_context(company_owned=True, valuation=True).open_at_date()
         qty_svl_prev = self.product.with_context(**action["context"]).quantity_svl
         self._create_stock_move(location_dest_id=self.test_stock_loc, qty=50)
@@ -73,7 +70,6 @@ class TestValuationLocation(
         wizard = self.sqh_model_svl.create(
             {
                 "location_id": self.test_stock_loc.id,
-                "include_child_locations": True,
                 "inventory_datetime": datetime.today(),
             }
         )
@@ -86,9 +82,7 @@ class TestValuationLocation(
         self.assertEqual(sum(records.mapped("quantity")), 100)
 
     def test_stock_location_valuation_with_svl_without_location_id(self):
-        wizard = self.sqh_model_svl.create(
-            {"include_child_locations": True, "inventory_datetime": datetime.today()}
-        )
+        wizard = self.sqh_model_svl.create({"inventory_datetime": datetime.today()})
         action = wizard.with_context(company_owned=True).open_at_date()
         records_prev = self.env[action["res_model"]].search(action["domain"])
         self._create_stock_move(location_dest_id=self.test_stock_loc, qty=100)
