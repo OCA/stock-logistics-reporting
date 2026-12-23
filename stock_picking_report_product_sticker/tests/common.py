@@ -1,7 +1,7 @@
 # Copyright 2023 Moduon Team S.L.
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl-3.0)
 
-from odoo.tests import new_test_user, tagged
+from odoo.tests import tagged
 
 from odoo.addons.product_sticker.tests.common import ProductStickerCommon
 
@@ -10,6 +10,8 @@ from ..models.stock_picking_type import REPORT_STICKER_POSITIONS
 
 @tagged("post_install", "-at_install")
 class ProductStickerStockCommon(ProductStickerCommon):
+    _test_user_groups = ("stock.group_stock_user",)
+
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
@@ -17,11 +19,6 @@ class ProductStickerStockCommon(ProductStickerCommon):
         cls.picking_type_out.show_product_stickers = REPORT_STICKER_POSITIONS[0][0]
         cls.stock_location = cls.env.ref("stock.stock_location_stock")
         cls.supplier_location = cls.env.ref("stock.stock_location_suppliers")
-        cls.env = cls.env(
-            user=new_test_user(
-                cls.env, "test_stock_user", groups="stock.group_stock_user"
-            )
-        )
 
     def _create_picking(self, picking_type, products):
         return self.env["stock.picking"].create(
@@ -35,7 +32,7 @@ class ProductStickerStockCommon(ProductStickerCommon):
                         0,
                         {
                             "product_id": product.id,
-                            "product_uom_id": product.uom_id.id,
+                            "uom_id": product.uom_id.id,
                             "location_id": self.stock_location.id,
                             "location_dest_id": self.supplier_location.id,
                             "quantity": 1,

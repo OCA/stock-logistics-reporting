@@ -11,11 +11,12 @@
                 t-if="o.show_product_stickers == 'bottom_left'"
                 name="delivery_sticker_section_bottom"
             >
-                <t t-call="product_sticker.report_sticker_template">
-                    <t t-set="stickers" t-value="o.sticker_ids" />
-                    <t t-set="position" t-value="o.show_product_stickers" />
-                    <t t-set="extra_classes" t-value="'text-start mt-5 mb-1'" />
-                </t>
+                <t
+                    t-call="product_sticker.report_sticker_template"
+                    stickers="o.sticker_ids"
+                    position="o.show_product_stickers"
+                    extra_classes="'text-start mt-5 mb-1'"
+                />
             </t>
         </xpath>
         <xpath expr="//div[hasclass('page')]/h2" position="before">
@@ -23,11 +24,12 @@
                 t-if="o.show_product_stickers == 'top_right'"
                 name="delivery_sticker_section_top"
             >
-                <t t-call="product_sticker.report_sticker_template">
-                    <t t-set="stickers" t-value="o.sticker_ids" />
-                    <t t-set="position" t-value="o.show_product_stickers" />
-                    <t t-set="extra_classes" t-value="'text-end mt-1 mb-1'" />
-                </t>
+                <t
+                    t-call="product_sticker.report_sticker_template"
+                    stickers="o.sticker_ids"
+                    position="o.show_product_stickers"
+                    extra_classes="'text-end mt-1 mb-1'"
+                />
             </t>
         </xpath>
     </template>
