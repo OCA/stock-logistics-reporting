@@ -9,7 +9,7 @@
     "author": "Camptocamp, Odoo Community Association (OCA)",
     "license": "AGPL-3",
     "website": "https://github.com/OCA/stock-logistics-reporting",
-    "depends": ["stock", "sale_order_line_position"],
+    "depends": ["sale_stock", "sale_order_line_position"],
     "data": [
         "report/report_deliveryslip.xml",
         "views/stock_move.xml",
