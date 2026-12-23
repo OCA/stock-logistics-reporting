@@ -46,7 +46,7 @@
         inherit_id="stock.stock_report_delivery_has_serial_move_line"
     >
         <xpath expr="//td[1]" position="before">
-            <td t-if="has_line_position">
+            <td t-if="has_line_position and has_serial_number">
                 <span t-field="move_line.position_sale_line" />
             </td>
         </xpath>
